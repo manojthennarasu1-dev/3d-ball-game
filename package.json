@@ -1,5 +1,6 @@
 {
   "name": "3d-game",
+  "homepage": "https://manojthennarasu1-dev.github.io/3d-ball-game/",
   "private": true,
   "version": "0.0.0",
   "type": "module",
@@ -7,14 +8,16 @@
     "dev": "vite",
     "build": "vite build",
     "lint": "eslint .",
-    "preview": "vite preview"
+    "preview": "vite preview",
+    "predeploy": "npm run build",
+    "deploy": "gh-pages -d dist"
   },
   "dependencies": {
+    "@react-three/drei": "^9.58.0",
+    "@react-three/fiber": "^8.16.0",
     "react": "^18.3.0",
     "react-dom": "^18.3.0",
-    "three": "^0.164.0",
-    "@react-three/fiber": "^8.16.0",
-    "@react-three/drei": "^9.58.0"
+    "three": "^0.164.0"
   },
   "devDependencies": {
     "@eslint/js": "^9.39.1",
@@ -24,6 +27,7 @@
     "eslint": "^9.39.1",
     "eslint-plugin-react-hooks": "^7.0.1",
     "eslint-plugin-react-refresh": "^0.4.24",
+    "gh-pages": "^6.3.0",
     "globals": "^16.5.0",
     "vite": "^7.2.4"
   }
